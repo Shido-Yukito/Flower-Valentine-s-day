@@ -5,7 +5,7 @@
 }
 
 body {
-    background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+    background: #000000;
     min-height: 100vh;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     overflow: hidden;
@@ -95,30 +95,23 @@ canvas {
 }
 
 .title {
-    font-size: 4em;
-    background: linear-gradient(45deg, #ff6b6b, #ff69b4, #ffb3d9);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    margin-bottom: 10px;
-    animation: glow 3s ease-in-out infinite;
-}
-
-@keyframes glow {
-    0%, 100% {
-        text-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
-    }
-    50% {
-        text-shadow: 0 0 30px rgba(255, 107, 107, 0.8);
-    }
+    font-size: 3.5em;
+    color: #ff6b9d;
+    margin-bottom: 15px;
+    animation: none;
+    font-family: 'Comic Sans MS', 'Trebuchet MS', cursive;
+    font-weight: normal;
+    letter-spacing: 1px;
 }
 
 .subtitle {
-    font-size: 1.5em;
+    font-size: 1.3em;
     color: #ffb3d9;
     margin-bottom: 40px;
     font-style: italic;
     animation: fadeInDelay 1.5s ease-out 0.3s both;
+    font-family: 'Comic Sans MS', cursive;
+    font-weight: normal;
 }
 
 @keyframes fadeInDelay {
@@ -133,32 +126,36 @@ canvas {
 .button {
     background: linear-gradient(45deg, #ff6b6b, #ff69b4);
     color: white;
-    border: none;
-    padding: 15px 40px;
-    font-size: 1.1em;
-    border-radius: 50px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    padding: 12px 35px;
+    font-size: 1.05em;
+    border-radius: 25px;
     cursor: pointer;
     transition: all 0.3s ease;
-    box-shadow: 0 5px 20px rgba(255, 107, 107, 0.4);
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
     margin: 20px 0;
     animation: fadeInDelay 1.5s ease-out 0.6s both;
+    font-family: 'Comic Sans MS', cursive;
+    font-weight: bold;
 }
 
 .button:hover {
-    transform: scale(1.05);
-    box-shadow: 0 8px 30px rgba(255, 107, 107, 0.6);
+    transform: scale(1.08);
+    box-shadow: 0 6px 25px rgba(255, 107, 107, 0.5);
 }
 
 .button:active {
-    transform: scale(0.95);
+    transform: scale(0.98);
 }
 
 .love-message {
     margin-top: 40px;
-    font-size: 1.2em;
+    font-size: 1.15em;
     color: #ffb3d9;
     animation: fadeInDelay 1.5s ease-out 0.9s both;
-    font-weight: 500;
+    font-weight: normal;
+    font-family: 'Comic Sans MS', cursive;
+    letter-spacing: 0.5px;
 }
 
 .floating-hearts {
@@ -247,6 +244,19 @@ canvas {
     top: 32px;
     left: 32px;
     box-shadow: 0 0 10px rgba(255, 235, 59, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flower-text {
+    font-size: 6px;
+    font-weight: bold;
+    color: #000;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    line-height: 1;
+    margin: auto;
 }
 
 /* Responsive design */

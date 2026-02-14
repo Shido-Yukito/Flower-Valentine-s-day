@@ -69,7 +69,7 @@ function spawnFlowers() {
             <div class="petal petal-4"></div>
             <div class="petal petal-5"></div>
             <div class="petal petal-6"></div>
-            <div class="flower-center"></div>
+            <div class="flower-center"><span class="flower-text">Noch</span></div>
         `;
         
         container.appendChild(flower);
@@ -92,7 +92,7 @@ function animate() {
     requestAnimationFrame(animate);
 }
 
-resizeCanvas();
+resizeCanvas();fno
 window.addEventListener('resize', resizeCanvas);
 animate();
 
