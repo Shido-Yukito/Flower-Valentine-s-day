@@ -49,6 +49,7 @@ function createExplosion() {
 function createMagic() {
     createExplosion();
     spawnFlowers();
+    document.body.style.background = '#ffc0cb';
 }
 
 function spawnFlowers() {
